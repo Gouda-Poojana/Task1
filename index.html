@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2>MyPortfolio</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+
+    <!-- Dark Mode Button -->
+    <li><button onclick="toggleMode()">🌙</button></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <img src="https://via.placeholder.com/150" alt="My Profile Picture">
+  <h1 id="typing"></h1>
+  <p>Web Developer | Frontend Enthusiast</p>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="card">
+  <h2>About Me</h2>
+  <p>
+    I am Poojana, a passionate web developer who enjoys building modern, responsive, and user-friendly websites using HTML, CSS, and JavaScript.
+  </p>
+</section>
+
+<!-- EDUCATION -->
+<center>
+    <section id="education" class="card">
+        <h2>Education</h2>
+        <ul>
+            <li>B.Tech - Malla Reddy Engineering College for Women's 
+                <p>Course -Computer Science and Engineering</p>
+                <p>2023 - 2027</p>
+                <p>CGPA : 8.09</p>
+            </li>
+            <li>Intermediate - Resonanace Junior College
+                <p>Marks - 707</p>
+            </li>
+
+            <li>SSC - Greenwood High School
+                <p>Grade - 71%</p>
+            </li>
+        </ul>
+    </section>
+</center>
+
+
+<!-- SKILLS -->
+ <center>
+<section id="skills" class="card">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Responsive Design</span>
+    <span>Java</span>
+    <span>GitHub</span>
+    <span>Communication Skills</span>
+    <span>Problem Solving</span>
+    <span>TeamWork</span>
+  </div>
+</section>
+ </center>
+
+<!-- PROJECTS -->
+ <center>
+<section id="projects" class="card">
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>Paddy Crop Disease Prediction</h3>
+    <p>Paddy Crop Disease Detection is a smart system designed to identify diseases in rice plants using image analysis or machine learning.
+
+Farmers often face crop losses due to diseases that are difficult to detect early. This system helps in early identification so that proper treatment can be applied quickly and yield loss can be reduced.</p>
+<p> Technologies Used: Python, TensorFlow, OpenCV, HTML, CSS</Html></p>
+
+  </div>
+
+  <div class="project">
+    <h3>Tongue Color Classification</h3>
+    <p>Tongue Color Classification is a health-based image analysis system that identifies different health conditions by analyzing the color of the human tongue.
+
+In traditional medicine systems, tongue color is an important indicator of a person's internal health. This project uses image processing or machine learning to classify tongue color and provide basic health suggestions.</p>
+<p>Technologies Used: HTML, CSS, JavaScript,Python (optional for ML), OpenCV (for image processing), Machine Learning (classification model)  </p>
+  </div>
+</section>
+ </center>
+
+<!-- RESUME -->
+ <center>
+<section id="resume" class="card">
+  <h2>Resume</h2>
+
+  <p><b>Name:</b> Gouda Poojana</p>
+  <p><b>Email:</b> goudapoojana123@gmail.com</p>
+  <p><b>Phone:</b> +91 7702648969</p>
+
+  <h3>Objective</h3>
+  <p>To become a skilled frontend developer.</p>
+
+  <a href="resume.pdf" class="btn" download>Download Resume</a>
+</section>
+ </center>
+
+<!-- CONTACT -->
+ <center>
+<section id="contact" class="card">
+  <h2>Contact Me</h2>
+
+  <input id="name" placeholder="Your Name" required>
+  <input id="email" placeholder="Your Email" required>
+  <textarea id="message" placeholder="Your Message" required></textarea>
+
+  <button type="button" onclick="submitForm()">Send Message</button>
+
+  <p id="status"></p>
+</section>
+ </center>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 poojana | Built with HTML, CSS & JavaScript</p>
+</footer>
+
+<script src="javascript.js"></script>
+</body>
+</html>
